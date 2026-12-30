@@ -1,111 +1,28 @@
-<h1 align="center">Hi 👋, I'm Sarcon Ulama</h1>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=zedd5221-svg"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=zedd5221-svg&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=zedd5221-svg&mode=dark&v=2026-11-11" width="100%" alt="SARCON's repositories as a metro map, one line per language" />
+</picture></a>
 
-<table>
-<tr>
-<td valign="top" width="100%">
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<h3>A passionate developer from Philippines 🇵🇭</h3>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=zedd5221-svg&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=zedd5221-svg&mode=dark&v=2026-11-11" width="100%" alt="About SARCON: Open-source maintainer" />
+</picture>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=zedd5221-svg&label=Profile%20views&color=0e75b6&style=flat" alt="zedd5221-svg" />
-</p>
+<a href="https://github.com/zedd5221-svg/ForgeCut"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=zedd5221-svg&i=0&r=ForgeCut&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=zedd5221-svg&i=0&r=ForgeCut&mode=dark&v=2026-11-11" width="49%" alt="ForgeCut: " /></picture></a> <a href="https://github.com/zedd5221-svg/Polymedic"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=zedd5221-svg&i=1&r=Polymedic&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=zedd5221-svg&i=1&r=Polymedic&mode=dark&v=2026-11-11" width="49%" alt="Polymedic: " /></picture></a>
+<a href="https://github.com/zedd5221-svg/NGL-APP"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=zedd5221-svg&i=2&r=NGL-APP&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=zedd5221-svg&i=2&r=NGL-APP&mode=dark&v=2026-11-11" width="49%" alt="NGL-APP: " /></picture></a> <a href="https://github.com/zedd5221-svg/tala"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=zedd5221-svg&i=3&r=tala&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=zedd5221-svg&i=3&r=tala&mode=dark&v=2026-11-11" width="49%" alt="tala: " /></picture></a>
 
-* 🔭 I’m currently working on **Polymedic Site**
-* 🌱 I’m currently learning **BS-Information Technology**
-* 👯 I’m looking to collaborate on **Thrift E shop**
-* 💬 Ask me about **Anything**
-* 📫 How to reach me **[zedd5221@gmail.com](mailto:zedd5221@gmail.com)**
-* ⚡ Fun fact **I'm unemployed final boss**
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=zedd5221-svg&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=zedd5221-svg&mode=dark&v=2026-11-11" width="100%" alt="Languages: PHP, Python, JavaScript, CSS, TypeScript, Batchfile" />
+</picture>
 
-<h3>Connect with me:</h3>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=zedd5221-svg&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=zedd5221-svg&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<p>
-<a href="https://dev.to/xyntax" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="xyntax" height="30" width="40">
-</a>
-</p>
+<a href="https://github.com/zedd5221-svg">GitHub</a>
 
-</td>
-
-<td valign="middle" align="center" width="35%" bgcolor="#ffffff" style="padding: 20px;">
-
-<div style="background-color: white; padding: 20px; border-radius: 15px;">
-
-<img src="cat.gif" alt="Cat GIF" width="250">
-
-</div>
-
-</td>
-</tr>
-</table>
-
-<h3 align="left">Languages and Tools:</h3>
-
-<p align="left">
-<a href="https://developer.android.com" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/>
-</a>
-<a href="https://www.arduino.cc/" target="_blank" rel="noreferrer">
-<img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/>
-</a>
-<a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-</a>
-<a href="https://bulma.io/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/gilbarbara/logos/804dc257b59e144eaca5bc6ffd16949752c6f789/logos/bulma.svg" alt="bulma" width="40" height="40"/>
-</a>
-<a href="https://codeigniter.com" target="_blank" rel="noreferrer">
-<img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" alt="codeigniter" width="40" height="40"/>
-</a>
-<a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
-</a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-</a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-</a>
-<a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/>
-</a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-<img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-</a>
-<a href="https://www.framer.com/" target="_blank" rel="noreferrer">
-<img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/>
-</a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-</a>
-<a href="https://www.java.com" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-</a>
-<a href="https://kotlinlang.org" target="_blank" rel="noreferrer">
-<img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/>
-</a>
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-</a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-</a>
-<a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/>
-</a>
-<a href="https://www.php.net" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>
-</a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-</a>
-<a href="https://reactnative.dev/" target="_blank" rel="noreferrer">
-<img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/>
-</a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-<img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-</a>
-</p>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=zedd5221-svg">GitSkins</a></sub>
